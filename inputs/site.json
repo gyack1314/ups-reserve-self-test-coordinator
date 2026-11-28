@@ -1,0 +1,39 @@
+{
+  "racks": {
+    "R1": {
+      "sources": [
+        "u1",
+        "u2"
+      ],
+      "min_minutes": 18
+    },
+    "R2": {
+      "sources": [
+        "u2",
+        "u3"
+      ],
+      "min_minutes": 20
+    },
+    "R3": {
+      "sources": [
+        "u4"
+      ],
+      "min_minutes": 9
+    }
+  },
+  "shared_paths": {
+    "u1": "X",
+    "u2": "Y",
+    "u3": "X",
+    "u4": "Z",
+    "line-z": "LZ"
+  },
+  "test_profiles": {
+    "partial": {
+      "duration": 10
+    },
+    "full": {
+      "duration": 24
+    }
+  }
+}

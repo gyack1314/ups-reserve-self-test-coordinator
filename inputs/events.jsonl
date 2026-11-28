@@ -1,0 +1,21 @@
+{"received": 0, "kind": "capacity", "source": "u1", "data": {"string": "b1", "backup": 28, "load": 0.51}}
+{"received": 0, "kind": "capacity", "source": "u2", "data": {"string": "b2", "backup": 31, "load": 0.52}}
+{"received": 0, "kind": "capacity", "source": "u3", "data": {"string": "b3", "backup": 24, "load": 0.42}}
+{"received": 1, "kind": "capacity", "source": "u4", "data": {"string": "b4", "backup": 24, "load": 0.25}}
+{"received": 3, "kind": "request", "source": "desk", "data": {"id": "t1", "ups": "u1", "profile": "partial", "by": 25}}
+{"received": 4, "kind": "request", "source": "desk", "data": {"id": "t2", "ups": "u2", "profile": "full", "by": 37}}
+{"received": 6, "kind": "test_start", "source": "u1", "data": {"id": "t1", "string": "b1", "at": 6}}
+{"received": 9, "kind": "path_change", "source": "rack", "data": {"path": "X", "capacity_pct": 65, "at": 8}}
+{"received": 12, "kind": "sample", "source": "u1", "data": {"id": "t1", "string": "b1", "range": [6, 11], "discharge": 4.5}}
+{"received": 13, "kind": "offline", "source": "u1", "data": {}}
+{"received": 18, "kind": "request", "source": "desk", "data": {"id": "independent", "ups": "u4", "profile": "partial", "by": 35}}
+{"received": 19, "kind": "alternate", "source": "rack", "data": {"rack": "R3", "source": "line-z", "backup": 18, "at": 18}}
+{"received": 20, "kind": "test_end", "source": "u1", "data": {"id": "t1", "at": 15, "reason": "limit", "string": "b1"}}
+{"received": 21, "kind": "test_start", "source": "u4", "data": {"id": "independent", "string": "b4", "at": 20}}
+{"received": 22, "kind": "capacity", "source": "u1", "data": {"string": "b1", "backup": 10, "load": 0.63}}
+{"received": 25, "kind": "replace", "source": "desk", "data": {"ups": "u1", "old": "b1", "new": "b1b", "at": 24}}
+{"received": 26, "kind": "sample", "source": "u1", "data": {"id": "t1", "string": "b1", "range": [11, 15], "discharge": 6.2}}
+{"received": 31, "kind": "sample", "source": "u4", "data": {"id": "independent", "string": "b4", "range": [20, 30], "discharge": 7.1}}
+{"received": 32, "kind": "test_end", "source": "u4", "data": {"id": "independent", "at": 30, "reason": "completed", "string": "b4"}}
+{"received": 36, "kind": "service_available", "source": "u1", "data": {"string": "b1b", "backup": 29, "at": 35}}
+{"received": 45, "kind": "request", "source": "desk", "data": {"id": "t3", "ups": "u2", "profile": "partial", "by": 68}}
